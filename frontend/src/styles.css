@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fb;color:#14233c;font-family:Arial,sans-serif}
+header{background:#14233c;color:white;padding:22px 6%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:28px;font-weight:800}
+.brand span{color:#5eead4}
+.tag,.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700}
+main{max-width:1250px;margin:auto;padding:35px 24px}
+.hero{margin-bottom:30px}
+.eyebrow{color:#0f766e}
+h1{font-size:36px;margin:12px 0}
+p{line-height:1.7}
+.hero p,.muted{color:#64748b}
+.workspace{display:grid;grid-template-columns:280px 1fr;gap:22px}
+.panel{background:white;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 6px 24px #14233c08}
+h2{font-size:19px;margin:0 0 12px}
+.upload{display:block;border:2px dashed #99cfc7;border-radius:12px;padding:18px;background:#f0fdfa;color:#0f766e;margin:20px 0}
+.upload input{width:100%;margin-top:12px;font-size:12px}
+button{cursor:pointer;border:0;border-radius:9px;font-weight:600}
+.document{display:block;width:100%;text-align:left;background:#f1f5f9;color:#334155;padding:14px;margin:8px 0;overflow-wrap:anywhere}
+.document.active{background:#ccfbf1;color:#115e59}
+.chat{min-height:530px;display:flex;flex-direction:column}
+.messages{flex:1;min-height:300px;max-height:550px;overflow:auto;padding:15px 0}
+.empty{text-align:center;color:#64748b;padding:70px 15px}
+.question{background:#14233c;color:white;padding:14px 18px;border-radius:14px 14px 0 14px;margin:20px 0 12px auto;width:fit-content;max-width:85%;overflow-wrap:anywhere}
+.answer{background:#f0fdfa;border:1px solid #ccfbf1;padding:18px;border-radius:12px;margin:12px 0 24px;white-space:pre-wrap;overflow-wrap:anywhere}
+.answer strong{color:#0f766e}
+.sources{font-size:13px;color:#475569}
+summary{cursor:pointer;color:#0f766e;font-size:13px;font-weight:bold}
+form{display:flex;gap:10px;border-top:1px solid #e2e8f0;padding-top:18px}
+form input{flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:10px;padding:14px;font-size:14px}
+form button{background:#0f766e;color:white;padding:12px 24px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.error{background:#fff1f2;color:#be123c;padding:12px;border-radius:8px}
+.loading{color:#0f766e;padding:20px}
+footer{text-align:center;color:#94a3b8;font-size:12px;padding:30px}
+@media(max-width:750px){.workspace{grid-template-columns:1fr}h1{font-size:28px}.tag{display:none}}
