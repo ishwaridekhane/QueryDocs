@@ -41,6 +41,10 @@ Angular / Nginx → Spring Boot REST API → PostgreSQL
 
 Vector similarity is calculated in Java; a dedicated vector database is not required.
 
+## Usage notes
+
+Supports text-based PDF and TXT files up to 5 MB and 100,000 extracted characters. Retrieved excerpts are sent to Groq for answer generation; use non-sensitive sample documents.
+
 ## Getting started
 
 Prerequisites: Java 17 or newer, Maven, Docker Desktop with Compose, and a Groq API key. Set `GROQ_API_KEY` in your shell environment.
@@ -58,13 +62,6 @@ For local Kubernetes, build the images, create the `querydocs` namespace and the
 kubectl -n querydocs apply -f k8s/deployment.yaml
 kubectl -n querydocs port-forward service/frontend 4201:80
 ```
-
-## Limitations
-
-- Text-based PDF/TXT only; maximum 5 MB and 100,000 extracted characters.
-- Follow-up context uses the preceding question, not the entire conversation.
-- Source-grounded prompting reduces but does not eliminate inaccurate answers.
-- No authentication or OCR. Use non-sensitive sample documents; retrieved excerpts are sent to an external AI service.
 
 ## Author
 
